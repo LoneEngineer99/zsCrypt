@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>zsCrypt.Fody</RootNamespace>
+    <AssemblyName>zsCrypt.Fody</AssemblyName>
+    <Description>Fody weaver that injects compile-time encryption keys into assemblies using the zsCrypt library.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="ModuleWeaver-old.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="FodyHelpers" Version="6.8.2" />
+  </ItemGroup>
+</Project>
